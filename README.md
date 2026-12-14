@@ -164,8 +164,7 @@ Through this project, I gained practical experience in:
 
 ## 👩‍💻 Developer  
 
-**Anuska Datta** and 
-**Bhavya Sharma**
+**Anuska Datta** 
 
 B.Tech – Computer Science and Engineering  
 Chandigarh University
