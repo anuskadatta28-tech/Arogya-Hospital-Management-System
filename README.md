@@ -77,9 +77,9 @@ Arogya-Hospital-Management-System/
 
 The project uses MySQL with three main tables:
 
-1. **patients** – Stores patient information such as name, age, gender, contact details and address.
-2. **doctors** – Stores doctor information, specialization and availability.
-3. **appointments** – Stores appointment details, including patient ID, doctor ID, date, time and appointment status.
+1. **Patients** – Stores patient information such as name, age, gender, contact details and address.
+2. **Doctors** – Stores doctor information, specialization and availability.
+3. **Appointments** – Stores appointment details, including patient ID, doctor ID, date, time and appointment status.
 
 The appointment table maintains relationships with the patient and doctor tables using foreign keys.
 
